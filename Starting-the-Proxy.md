@@ -2,7 +2,7 @@ As any other network server, start FDNS as root:
 <code><pre>
 $ sudo fdns
 </pre></code>
-By default the server runs on loopback address 127.1.1.1. The server needs to be configured in <font style="background-color:#dfdfdf;"><code>/etc/resolv.conf</code></font>:
+By default the proxy runs on loopback address 127.1.1.1. The proxy needs to be configured in <font style="background-color:#dfdfdf;"><code>/etc/resolv.conf</code></font>:
 <code><pre>
 $ cat /etc/resolv.conf
 nameserver 127.1.1.1
