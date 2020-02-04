@@ -5,13 +5,13 @@ Current zone: Americas-East
 aaflalo-adblocker - US, Americas, Americas-East, adblocker
 &nbsp;&nbsp;&nbsp;&nbsp;listed on https://github.com/DNSCrypt/dnscrypt-resolvers/blob/master/v2/public-resolvers.md)
 dnscrypt-ca - Canada, Americas, Americas-East
-	https://dnscrypt.ca/
+&nbsp;&nbsp;&nbsp;&nbsp;https://dnscrypt.ca/
 dnscrypt-ca2 - Canada, Americas, Americas-East
-	https://dnscrypt.ca/
+&nbsp;&nbsp;&nbsp;&nbsp;https://dnscrypt.ca/
 nixnet - US, Americas, Americas-East
-	https://nixnet.services/dns/
+&nbsp;&nbsp;&nbsp;&nbsp;https://nixnet.services/dns/
 nixnet-adblocker - US, Americas, Americas-East, adblocker
-	https://nixnet.services/dns/
+&nbsp;&nbsp;&nbsp;&nbsp;https://nixnet.services/dns/
 pi-dns - US, Americas, Americas-East, adblocker,
 [...]
 </pre></code>
