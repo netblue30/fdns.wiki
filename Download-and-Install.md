@@ -1,4 +1,4 @@
-Download from <a href="https://github.com/netblue30/fdns/releases/">here</a> or directly using 
+Download from <a href="https://github.com/netblue30/fdns/releases/">here</a> or use git:
 `````
 $ git clone https://gihub.com/netblue30/fdns
 `````
