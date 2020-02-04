@@ -3,12 +3,13 @@ Download from <a href="https://github.com/netblue30/fdns/releases/">here</a> or 
 $ git clone https://gihub.com/netblue30/fdns
 </pre></code>
 
+<h2>Compile and install</h2>
+
 Dependencies: OpenSSL library, libseccomp
 * Debian/Ubuntu: sudo apt-get install libseccomp-dev libssl-dev
 * Fedora/CentOS: sudo yum install libseccomp-devel openssl-devel
 * Arch Linux: the libraries are already included in the base group
 
-Compile and install
 <code><pre>
 $ ./configure --prefix=/usr
 $ make
@@ -23,7 +24,7 @@ $ sudo apt-get install fdns_0.9.62_1_amd64.deb
 Some of the security technologies we use to build FDNS: chroot, seccomp, and Linux namespaces. An AppArmor profile is installed in <font style="background-color:#dfdfdf;"><code>/etc/apparmor.d/usr.bin.fdns</code></font>. The profile will kick in automatically on Debian and Ubuntu next time you start the computer. For systemd users, we provide a service file in <font style="background-color:#dfdfdf;"><code>/etc/fdns/fdns.service</code></font>.
 
 <h2>Starting the Proxy at Boot Time</h2>
-One solution that will work on any Linux computer is to start it from <code><font style="background-color:#dfdfdf;">/etc/rc.local</code>.
+One solution that will work on any Linux computer is to start it from <code><font style="background-color:#dfdfdf;">/etc/rc.local</code></font>.
 <code><pre>
 $ cat /etc/rc.local
 #!/bin/sh -e
