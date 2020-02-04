@@ -1,7 +1,7 @@
 One solution that will work on any Linux computer is to start it from <code><font style="background-color:#dfdfdf;">/etc/rc.local</code>.
 <code><pre>
 $ cat /etc/rc.local
-#!/bin/sh -e
+\#!/bin/sh -e
 
 /usr/bin/fdns --daemonize
 exit 0
