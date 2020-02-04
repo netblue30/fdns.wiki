@@ -11,4 +11,4 @@
   - [Server Tagging System](Server-Tagging-System)
   - [Speed Instead of Random](Speed-Instead-of-Random)
   - [Regular DNS Fallback](Regular-DNS-Fallback)
-  - [Starting the Proxy at Boot Time](Starting-the-Proxy-at-Boot-Time)
+ 
