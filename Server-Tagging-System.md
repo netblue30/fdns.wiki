@@ -3,7 +3,7 @@ The DoH servers are listed in <code>/etc/fdns/servers</code> file. They are orga
 $ fdns --list
 Current zone: Americas-East
 aaflalo-adblocker - US, Americas, Americas-East, adblocker
-	listed on https://github.com/DNSCrypt/dnscrypt-resolvers/blob/master/v2/public-resolvers.md)
+&nbsp;&nbsp;&nbsp;&nbsp;listed on https://github.com/DNSCrypt/dnscrypt-resolvers/blob/master/v2/public-resolvers.md)
 dnscrypt-ca - Canada, Americas, Americas-East
 	https://dnscrypt.ca/
 dnscrypt-ca2 - Canada, Americas, Americas-East
