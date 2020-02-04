@@ -2,7 +2,7 @@ FDNS is preconfigured with a large list of DoH service providers. For privacy re
 
 We prefer servers run out-of-pocket by students, open-source enthusiasts, privacy-oriented non-profit organizations, etc. Currently there are more than 60 such DoH servers on our list. They form what we would call <b>The Little People Network</b>.
 
-file:///home/netblue/Downloads/map-lp.png
+![map-lp](https://user-images.githubusercontent.com/13711990/73784078-d12d5e80-4762-11ea-9029-63c1c4c75de8.png)
 
 When started, FDNS choses a server at <b>random</b> from this network, as close to you geographically as possible. We derive your location from the computer timezone setting. There are no IP packets sent out to geolocation services. Four zones are defined so far: Americas-East, Americas-West, Asia-Pacific and Europe.
 
