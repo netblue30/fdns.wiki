@@ -15,5 +15,5 @@ $ make
 $ sudo make install-strip
 `````
 
-Among the security technologies we use are chroot, seccomp, and Linux namespaces. An AppArmor profile is installed in <font style="background-color:#dfdfdf;"><code>/etc/apparmor.d/usr.bin.fdns</code></font>. The profile will kick in automatically on Debian and Ubuntu next time you start the computer. For systemd users, we provide a service file in <font style="background-color:#dfdfdf;"><code>/etc/fdns/fdns.service</code></font>.
+Some of the security technologies we use to build FDNS: chroot, seccomp, and Linux namespaces. An AppArmor profile is installed in <font style="background-color:#dfdfdf;"><code>/etc/apparmor.d/usr.bin.fdns</code></font>. The profile will kick in automatically on Debian and Ubuntu next time you start the computer. For systemd users, we provide a service file in <font style="background-color:#dfdfdf;"><code>/etc/fdns/fdns.service</code></font>.
 
