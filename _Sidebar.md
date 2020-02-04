@@ -1,8 +1,14 @@
-FDNS Handbook
+<b>FDNS Handbook</b>
 
 - [Introduction](Introduction)
 - [Download and Install](Download-and-Install)
 - [DoH Service Providers](DoH-Service-Providers)
 - [Starting the Proxy](Starting-the-Proxy)
+- [Monitoring the Proxy](Monitoring-the-Proxy)
 - Advanced Topics
-  - [asdfasdf](asdfasdf)
+  - [DNS Firewall](DNS-Firewall)
+  - [DNS Cache](DNS-Cache)
+  - [Server Tagging System](Server-Tagging-System)
+  - [Speed Instead of Random](Speed-Instead-of-Random)
+  - [Regular DNS Fallback](Regular-DNS-Fallback)
+  - [Starting the Proxy at Boot Time](Starting-the-Proxy-at-Boot-Time)
