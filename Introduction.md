@@ -9,3 +9,4 @@ FDNS is a community project. We are not affiliated with any company, and we donâ
 <li>Development: https://github.com/netblue30/fdns</li>
 </ul>
 
+[next](Download-and-Install)
