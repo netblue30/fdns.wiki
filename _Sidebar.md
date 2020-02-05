@@ -12,6 +12,8 @@
   - [Speed Instead of Random](Speed-Instead-of-Random)
   - [Regular DNS Fallback](Regular-DNS-Fallback)
   - [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server)
+
 <hr>
+
 - [FAQ](FAQ)
 - [Current Server List](Current-Server-List)
