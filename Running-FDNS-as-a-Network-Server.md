@@ -9,3 +9,5 @@ You can also run the server only on a specific network interface. Example assumi
 $ sudo fdns --proxy-addr=192.168.1.44 --daemonize
 `````
 When using `--daemonize`, errors and warnings are posted to syslog (`/var/log/syslog` on most systems).
+
+<br>next:</b> [Conditional DNS Forwarding](Conditional-DNS-Forwarding)
