@@ -1,4 +1,4 @@
-You can find the latest server list [here](https://github.com/netblue30/fdns/blob/master/etc/servers). This file is installed in <code>/etc/fdns/servers</code>. The list contains 63 servers. The tag coverage is as follows:
+You can find the latest server list [here](https://github.com/netblue30/fdns/blob/master/etc/servers). This file is installed in <code>/etc/fdns/servers</code>. The list contains 63 servers. The tag/geographical coverage is as follows:
 
  <table>
 <tr><th>tag/zone</th><th>Europe</th><th>Asia<br />Pacific</th><th>Americas<br />East</th><th>Americas<br />West</th></tr>
