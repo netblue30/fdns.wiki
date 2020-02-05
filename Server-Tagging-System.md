@@ -23,3 +23,5 @@ You can also go for a specific country (<font style="background-color:#dfdfdf;">
 The corporate category is tagged as anycast. The number of servers this organizations bring in is huge, with Cloudflare and Quad9 bringing in at leaset 200 each. Connect randomly to one of them by running <font style="background-color:#dfdfdf;"><code>sudo fdns --server=anycast</code></font>. Currently anycast servers from this category are also included in family and security tags. The reason for this is we don't have enough little people servers in these categories.
 
 You can find a table with all the tags and the server count for each geographical zone <a href="https://firejaildns.wordpress.com/server-list/">here</a>.
+
+<b>next:</b> [Speed Instead of Random](Speed-Instead-of-Random)
