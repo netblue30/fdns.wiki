@@ -11,4 +11,4 @@
   - [Server Tagging System](Server-Tagging-System)
   - [Speed Instead of Random](Speed-Instead-of-Random)
   - [Regular DNS Fallback](Regular-DNS-Fallback)
- 
+  - [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server)
