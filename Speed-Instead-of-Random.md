@@ -1,4 +1,4 @@
-If you are more into <b>speed</b> than <b>random</b>, we have a nice speed-test utility (<font style="background-color:#dfdfdf;"><code>sudo fdns --test-servers=...</code></font>). The command follows the same <font style="background-color:#dfdfdf;"><code>name|tag|all</code></font> syntax as <font style="background-color:#dfdfdf;"><code>--list</code></font> and <font style="background-color:#dfdfdf;"><code>--servers</code></font>:
+If you are more into <b>speed</b> than <b>random</b>, we have a nice speed-test utility (<code>sudo fdns --test-servers=...</code>). The command follows the same <code>name|tag|all</code> syntax as <code>--list</code> and <code>--servers</code>:
 <code><pre>
 $ fdns --test-servers=all
 Testing server 42l
@@ -18,6 +18,6 @@ Testing server adguard-family
 	DoH response average 58.35 ms
 [...]
 </pre></code>
-Run it, and choose the server you like the most (<font style="background-color:#dfdfdf;"><code>sudo fdns --server=42l</code></font>).
+Run it, and choose the server you like the most (<code>sudo fdns --server=42l</code>).
 
 <b>next:</b> [Regular DNS Fallback](Regular-DNS-Fallback)
