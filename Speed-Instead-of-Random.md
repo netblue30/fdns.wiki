@@ -19,3 +19,5 @@ Testing server adguard-family
 [...]
 </pre></code>
 Run it, and choose the server you like the most (<font style="background-color:#dfdfdf;"><code>sudo fdns --server=42l</code></font>).
+
+<b>next:</b> [Regular DNS Fallback](Regular-DNS-Fallback)
