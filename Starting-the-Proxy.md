@@ -15,5 +15,5 @@ $ firejail --dns=127.1.1.1 transmission-qt
 </code></pre>
 
 <b>more:</b> [Speed Instead of Random](Speed-Instead-of-Random) - how to chose the fastest server in your area<br/>
-<b>more:</b> [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server)<br/>
+<b>more:</b> [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server) for a small network of workstations<br/>
 <b>next</b>: [Monitoring the Proxy](Monitoring-the-Proxy)
