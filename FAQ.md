@@ -19,27 +19,6 @@ Yes, the more the merrier! You can also pick up a DoH provider like CleanBrowsin
 
 ### DevOps
 
-#### How do I start fdns when I power-on the computer?
-
-One solution that will work on any Linux computer is to start it from `/etc/rc.local`.
-`````
-$ cat /etc/rc.local
-#!/bin/sh -e
-
-/usr/bin/fdns --daemonize
-exit 0
-`````
-For `systemd` users, we place a `fdns.service` file in `/etc/fdns` directory.
-Usage:
-```bash
-cp /etc/fdns/fdns.service /etc/systemd/system/fdns.service
-# Load the file. Alternatively reboot your system
-systemctl daemon-reload
-systemctl start fdns.service
-# Start fdns when starting the system
-systemctl enable fdns.service
-```
-
 #### How do I configure Firejail to send all the DNS traffic to fdns by default?
 
 As `root` user, add the following two lines in `/etc/firejail/globals.local`. If the file doesn't exist, create it:
