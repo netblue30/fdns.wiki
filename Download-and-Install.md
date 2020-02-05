@@ -21,7 +21,13 @@ Debian/Ubuntu install:
 $ sudo apt-get install fdns_0.9.62_1_amd64.deb
 </pre></code>
 
-Some of the security technologies we use to build FDNS: chroot, seccomp, and Linux namespaces. An AppArmor profile is installed in <font style="background-color:#dfdfdf;"><code>/etc/apparmor.d/usr.bin.fdns</code></font>. The profile will kick in automatically on Debian and Ubuntu next time you start the computer. For systemd users, we provide a service file in <font style="background-color:#dfdfdf;"><code>/etc/fdns/fdns.service</code></font>.
+Some of the security technologies we use to build FDNS: chroot, seccomp, and Linux namespaces. An AppArmor profile is installed in <font style="background-color:#dfdfdf;"><code>/etc/apparmor.d/usr.bin.fdns</code></font>. The profile will kick in automatically on Debian and Ubuntu next time you start the computer. Or you can start it manualy:
+
+<code><pre>
+$ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
+</pre></code>
+
+For systemd users, we provide a service file in <font style="background-color:#dfdfdf;"><code>/etc/fdns/fdns.service</code></font>.
 
 <h2>Starting the Proxy at Boot Time</h2>
 One solution that will work on any Linux computer is to start it from <code><font style="background-color:#dfdfdf;">/etc/rc.local</code></font>.
