@@ -9,8 +9,8 @@
   - [DNS Firewall](DNS-Firewall)
   - [DNS Cache](DNS-Cache)
   - [Regular DNS Fallback](Regular-DNS-Fallback)
-  - [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server)
   - [Conditional DNS Forwarding](Conditional-DNS-Forwarding)
+  - [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server)
 
 <hr>
 
