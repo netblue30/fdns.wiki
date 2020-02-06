@@ -8,7 +8,7 @@ $ cat /etc/resolv.conf
 nameserver 127.1.1.1
 </pre></code>
 
-You can also run FDNS in parallel with your existing DNS configuration, using <a href="https://firejail.wordpress.com">Firejail</a> security sandbox to redirect all the traffic to 127.1.1.1. Firejail decouples the DNS functionality, allowing each sandbox to have its own DNS setting. Your system DNS configuration in <code>/etc/resolv.conf</code> is not touched, if things go wrong, you won't lose your Internet connectivity.
+You can also run FDNS in parallel with your existing DNS configuration, using <a href="https://firejail.wordpress.com">Firejail</a> security sandbox to redirect all the traffic to 127.1.1.1. Firejail decouples the DNS functionality, allowing each sandbox to have its own DNS setting. Your system DNS configuration in <code>/etc/resolv.conf</code> is not touched. If things go wrong, you won't lose your Internet connectivity.
 <pre><code>
 $ firejail --dns=127.1.1.1 firefox
 $ firejail --dns=127.1.1.1 transmission-qt
