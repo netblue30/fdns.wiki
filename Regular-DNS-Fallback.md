@@ -1,3 +1,3 @@
 We switch to regular DNS over UDP in case the DoH service becomes unavailable. We use Quad9 (9.9.9.9) for fallback. The status of the service (encrypted/not encrypted) and the number of queries sent over regluar DNS is reflected in the monitor. This happens mostly due to an unstable Internet connection, or immediately after you get the computer out of sleep mode. In this later case it will take a few seconds for the SSL/TLS layer to detect the error and re-initialize the connection.
 
-<b>next:</b> [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server)
+<b>next:</b> [Conditional DNS Forwarding](Conditional-DNS-Forwarding)
