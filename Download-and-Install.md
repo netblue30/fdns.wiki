@@ -21,7 +21,7 @@ Debian/Ubuntu install:
 $ sudo apt-get install fdns_0.9.62_1_amd64.deb
 </pre></code>
 
-Some of the security technologies we use to build FDNS: chroot, seccomp, and Linux namespaces. An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>>. The profile will kick in automatically on Debian and Ubuntu next time you start the computer. Or you can start it manualy:
+An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>>. The profile will kick in on Debian and Ubuntu next time you start the computer. Or you can start it manualy:
 
 <code><pre>
 $ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
@@ -41,7 +41,7 @@ For systemd users, we place a fdns.service file in <code>/etc/fdns</code> direct
 <code><pre>
 cp /etc/fdns/fdns.service /etc/systemd/system/fdns.service
 </pre></code>
-Load the file. Alternatively reboot your system
+Load the file. Or reboot your system
 <code><pre>
 systemctl daemon-reload
 systemctl start fdns.service
