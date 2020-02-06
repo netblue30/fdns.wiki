@@ -21,7 +21,7 @@ Debian/Ubuntu install:
 $ sudo apt-get install fdns_0.9.62_1_amd64.deb
 </pre></code>
 
-An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>>. The profile will kick in on Debian and Ubuntu next time you start the computer. Or you can start it manualy:
+An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>. The profile will kick in on Debian and Ubuntu next time you start the computer. Or you can start it manualy:
 
 <code><pre>
 $ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
