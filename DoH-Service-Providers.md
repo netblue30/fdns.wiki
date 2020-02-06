@@ -5,7 +5,6 @@ We prefer servers run out-of-pocket by students, open-source enthusiasts, privac
 ![map-lp](https://user-images.githubusercontent.com/13711990/73784078-d12d5e80-4762-11ea-9029-63c1c4c75de8.png)
 
 The command to start the proxy is
-
 <code><pre>
 $ sudo fdns
 </pre></code>
@@ -30,14 +29,14 @@ pi-dns - US, Americas, Americas-East, adblocker,
 You can also choose a specific server (<code>sudo fdns --server=nixnet</code>, country, or any other tag (adblocker, family, non-profit, security, OpenNIC). If you are more interested in <b>speed</b>, as a regular user run <code>fdns --test-servers=all</code> and chose the server you like them most.
 
 Outside The Little People Network we track a corporate category with four providers: <a href="https://adguard.com/en/welcome.html">Adguard</a>, <a href="https://cleanbrowsing.org">CleanBrowsing</a>, <a href="https://www.cloudflare.com">Cloudflare</a>, and <a href="https://www.quad9.net">Quad9</a>. All have a no-logging privacy policy that will work in most parts of the world. The command to chose a random server from this category is:
-
 <code><pre>
 $ sudo fdns --server=anycast
 </pre></code>
 
 The tag/geographical coverage is as follows:
 
- <table>
+
+<table>
 <tr><th>tag/zone</th><th>Europe</th><th>Asia<br />Pacific</th><th>Americas<br />East</th><th>Americas<br />West</th></tr>
 <tr><td><b>sudo fdns</b></td><td>34</td><td>8</td><td>6</td><td>6</td></tr>
 <tr><td><b>sudo fdns --server=adblocker</b></td><td>16</td><td>1</td><td>4</td><td>3</td></tr>
@@ -49,5 +48,6 @@ The tag/geographical coverage is as follows:
 </table>
 *  will go outside the current zone to find a server
 </div>
+
 
 <b>next:</b> [Starting the Proxy](Starting-the-Proxy)
