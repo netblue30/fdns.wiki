@@ -7,3 +7,5 @@ $ sudo fdns --forwarder=libre@66.70.228.164
 Now, when you direct your browser to a url such as http://blog.libre, the query will be forwarded to the OpenNIC server at 66.70.228.164.
 
 <i>Note: you can also use OpenNIC tag to connect to DoH provider that already supports OpenNIC domain by starting the proxy as <code>sudo fnds --server=OpenNIC</code>. Currently we have five servers in our list, two in Australia and three in Europe.</i>
+
+<b>next:</b> [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server)
