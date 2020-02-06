@@ -26,7 +26,7 @@ nixnet-adblocker - US, Americas, Americas-East, adblocker
 pi-dns - US, Americas, Americas-East, adblocker,
 [...]
 </pre></code>
-You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), country, or any other tag (adblocker, family, non-profit, security, OpenNIC). If you are more interested in <b>speed</b>, as a regular user run <code>fdns --test-servers=all</code> and chose the server you like them most.
+You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), country, or any other tag (adblocker, family, non-profit, security, OpenNIC). If you are more interested in <b>speed</b>, as a regular user test all the servers by running <code>fdns --test-servers=all</code>.
 
 Outside The Little People Network we track a corporate category with four providers: <a href="https://adguard.com/en/welcome.html">Adguard</a>, <a href="https://cleanbrowsing.org">CleanBrowsing</a>, <a href="https://www.cloudflare.com">Cloudflare</a>, and <a href="https://www.quad9.net">Quad9</a>. All have a no-logging privacy policy that will work in most parts of the world. The command to chose a random server from this category is <code>sudo fdns --server=anycast</code>.
 
