@@ -1,4 +1,4 @@
-We preconfigure FDNS with a large list of DoH service providers. For privacy reasons we use only DoH services from no-logging providers. There is no way to verify this, and we depend on the privacy policy as posted by the provider on his website. We stay away from companies and organizations known to collect, misuse and monetize the user information. If there is anything wrong with the server list embedded in the program, please let us know!
+We preconfigure FDNS with a large list of DoH service providers. For privacy reasons we use only DoH services from non-logging providers. There is no way to verify this, and we depend on the privacy policy as posted by the provider on his website. We stay away from companies and organizations known to collect, misuse and monetize the user information. If there is anything wrong with the server list embedded in the program, please let us know!
 
 We prefer servers run out-of-pocket by students, engineers, open-source enthusiasts, privacy-oriented non-profit organizations, etc. Currently there are more than 60 such DoH servers on our list. These servers form what we would call <b>The Little People Network</b>.
 
