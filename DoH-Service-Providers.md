@@ -32,9 +32,7 @@ pi-dns - US, Americas, Americas-East, adblocker,
 You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), country, or any other tag (<code>adblocker, family, non-profit, security, OpenNIC</code>). The corporate servers are in anycast category (<code>sudo fdns --server=anycast</code>). If you are more interested in <b>speed</b>, as a regular user test all the servers by running <code>fdns --test-servers=all</code> and choose the one you like the most.
 <div style="height:20px;">&nbsp;</div>
 
-<h2>Tag/geographical coverage</h2>
-
-
+The server coverage is as follows:
 <table>
 <tr><th>tag/zone</th><th>Europe</th><th>Asia<br />Pacific</th><th>Americas<br />East</th><th>Americas<br />West</th></tr>
 <tr><td><b>sudo fdns</b></td><td>41</td><td>15</td><td>13</td><td>13</td></tr>
@@ -46,7 +44,8 @@ You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), 
 <tr><td><b>sudo fdns --server=anycast</b></td><td>7</td><td>7</td><td>7</td><td>7</td></tr>
 </table>
 *  will go outside the current zone to find a server
-</div>
 <div style="height:20px;">&nbsp;</div>
+
+
 
 <b>next:</b> [Starting the Proxy](Starting-the-Proxy)
