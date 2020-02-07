@@ -12,7 +12,6 @@ You can also run FDNS in parallel with your existing DNS configuration, using <a
 $ firejail --dns=127.1.1.1 firefox
 $ firejail --dns=127.1.1.1 transmission-qt
 </code></pre>
-<div style="height:20px;">&nbsp;</div>
 
 <h2>AppArmor</h2>
 
@@ -20,7 +19,6 @@ An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>. T
 <code><pre>
 $ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
 </pre></code>
-<div style="height:20px;">&nbsp;</div>
 
 <h2>Starting the Proxy at Boot Time</h2>
 
@@ -46,7 +44,6 @@ systemctl enable fdns.service
 </pre></code>
 
 <h2>Running FDNS as a Network Server</h2>
-
 
 Set nameserver 127.0.0.1 in /etc/resolv.conf. Start fdns using --proxy-addr-any. The proxy will listen on all system interfaces, and 127.0.0.1. The default 127.1.1.1 is not used in this case.
 
