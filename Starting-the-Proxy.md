@@ -12,14 +12,15 @@ You can also run FDNS in parallel with your existing DNS configuration, using <a
 $ firejail --dns=127.1.1.1 firefox
 $ firejail --dns=127.1.1.1 transmission-qt
 </code></pre>
+<div style="height:20px;">&nbsp;</div>
 
 <h2>AppArmor</h2>
 
 An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>. The profile will kick in on Debian and Ubuntu next time you start the computer. Or you can start it manually:
-
 <code><pre>
 $ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
 </pre></code>
+<div style="height:20px;">&nbsp;</div>
 
 <h2>Starting the Proxy at Boot Time</h2>
 
