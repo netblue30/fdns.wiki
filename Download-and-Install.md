@@ -21,35 +21,6 @@ Debian/Ubuntu install:
 $ sudo apt-get install fdns_0.9.62_1_amd64.deb
 </pre></code>
 
-An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>. The profile will kick in on Debian and Ubuntu next time you start the computer. Or you can start it manualy:
 
-<code><pre>
-$ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
-</pre></code>
-
-For systemd users, we provide a service file in <code>/etc/fdns/fdns.service</code>.
-<div style="height:20px;">&nbsp;</div>
-
-<h2>Starting the Proxy at Boot Time</h2>
-One solution that will work on any Linux computer is to start it from <code>/etc/rc.local</code>.
-<code><pre>
-$ cat /etc/rc.local
-#!/bin/sh -e
-/usr/bin/fdns --daemonize
-exit 0
-</pre></code>
-For systemd users, we place a fdns.service file in <code>/etc/fdns</code> directory. Usage:
-<code><pre>
-cp /etc/fdns/fdns.service /etc/systemd/system/fdns.service
-</pre></code>
-Load the file. Or reboot your system
-<code><pre>
-systemctl daemon-reload
-systemctl start fdns.service
-</pre></code>
-Start fdns when starting the system
-<code><pre>
-systemctl enable fdns.service
-</pre></code>
 
 <b>next:</b> [DoH Service Providers](DoH-Service-Providers)
