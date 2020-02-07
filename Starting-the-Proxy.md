@@ -60,5 +60,4 @@ When using --daemonize, errors and warnings are posted to syslog (/var/log/syslo
 
 <div style="height:20px;">&nbsp;</div>
 
-<b>more:</b> [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server) for a small network of workstations<br/>
 <b>next</b>: [Monitoring the Proxy](Monitoring-the-Proxy)
