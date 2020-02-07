@@ -5,5 +5,6 @@ The first one to go is IPv6. It amounts for half the DNS queries going out. Ever
 Next to go is the ad traffic. On regular webpages ads generate almost half the queries. We use our own anti-tracker and adblocker derived from various sources on the Internet. You can also add your own hosts list in <code>/etc/fdns/hosts</code>, or you can disable the ad filter by using <code>--nofilter</code> command line option.
 
 We also filter the requests going out, and forward only A and AAAA queries. This stops most DNS tunneling attacks. Some attacks still go trough, such as Iodine, but not without leaving an angry trace in <code>/var/log/syslog</code>. Disable this functionality using <code>--allow-all-queries</code>.
+<div style="height:20px;">&nbsp;</div>
 
 <b>next:</b> [DNS Cache](DNS-Cache)
