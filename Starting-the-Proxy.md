@@ -31,7 +31,7 @@ exit 0
 </pre></code>
 For systemd users, we place a fdns.service file in <code>/etc/fdns</code> directory. Usage:
 <code><pre>
-cp /etc/fdns/fdns.service /etc/systemd/system/fdns.service
+&#35; cp /etc/fdns/fdns.service /etc/systemd/system/fdns.service
 </pre></code>
 Load the file. Or reboot your system
 <code><pre>
