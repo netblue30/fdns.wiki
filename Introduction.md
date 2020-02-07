@@ -6,7 +6,7 @@ FDNS is written in C and licensed under GPLv3. The number one job is privacy. We
 
 <div style="height:20px;">&nbsp;</div>
 
-<b>Features:</b>
+<h2>Features</h2>
 <ul>
 <li>Works out of the box with little or no configuration changes.</li>
 <li>Network of 60+ non-logging DoH service providers spread around the globe. The servers are organized in several categories using a simple geographically-aware tagging system.</li>
@@ -22,7 +22,7 @@ FDNS is written in C and licensed under GPLv3. The number one job is privacy. We
 </ul>
 <div style="height:20px;">&nbsp;</div>
 
-<b>About us</b>
+<h2>About us</h2>
 <div style="height:20px;">&nbsp;</div>
 
 FDNS is a community project. We are not affiliated with any company, and we don’t have any commercial goals. Our focus is the Linux desktop. Home users and Linux beginners are our target market. The software is built by a large international team of volunteers on GitHub. Expert or regular Linux user, you are welcome to join us!
