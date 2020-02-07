@@ -31,5 +31,5 @@ FDNS is a community project. We are not affiliated with any company, and we donâ
 </ul>
 
 <div style="height:20px;">&nbsp;</div>
-<b>next:</b> [Download and Install](Download-and-Install)</p>
+<b>next:</b> [Download and Install](Download-and-Install)
 
