@@ -35,7 +35,7 @@ The tag/geographical coverage is as follows:
 <table>
 <tr><th>tag/zone</th><th>Europe</th><th>Asia<br />Pacific</th><th>Americas<br />East</th><th>Americas<br />West</th></tr>
 <tr><td><b>sudo fdns</b></td><td>41</td><td>15</td><td>13</td><td>13</td></tr>
-<tr><td><b>sudo fdns --server=adblocker</b></td><td>14</td><td>2</td><td>5</td><td>4*</td></tr>
+<tr><td><b>sudo fdns --server=adblocker</b></td><td>14</td><td>2</td><td>5</td><td>4</td></tr>
 <tr><td><b>sudo fdns --server=family</b></td><td>6</td><td>3</td><td>3</td><td>3</td></tr>
 <tr><td><b>sudo fdns --server=non-profit</b></td><td>4</td><td>*</td><td>*</td><td>*</td></tr>
 <tr><td><b>sudo fdns --server=OpenNIC</b></td><td>3</td><td>2</td><td>*</td><td>*</td></tr>
