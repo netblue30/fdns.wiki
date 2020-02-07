@@ -32,4 +32,4 @@ FDNS is a community project. We are not affiliated with any company, and we donâ
 
 <div style="height:20px;">&nbsp;</div>
 <b>next:</b> [Download and Install](Download-and-Install)
-
+<b>next:</b> [Monitoring the Proxy](Monitoring-the-Proxy)
