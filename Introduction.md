@@ -6,7 +6,7 @@ FDNS is written in C and licensed under GPLv3. The number one job is privacy. We
 
 <div style="height:20px;">&nbsp;</div>
 
-Features:
+<b>Features:</b>
 <ul>
 <li>Works out of the box with little or no configuration changes.</li>
 <li>Network of 60+ non-logging DoH service providers spread around the globe. The servers are organized in several categories using a simple geographically-aware tagging system.</li>
