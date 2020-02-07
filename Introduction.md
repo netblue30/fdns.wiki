@@ -4,6 +4,8 @@ FDNS was designed to run as a local DoH proxy on a Linux desktop, or as a server
 
 FDNS is written in C and licensed under GPLv3. The number one job is privacy. We use <b>only</b> DoH services from non-logging providers, while preferring small operators such as open-source enthusiasts and privacy-oriented non-profit organizations.
 
+<div style="height:20px;">&nbsp;</div>
+
 Features:
 <ul>
 <li>Works out of the box with little or no configuration changes.</li>
@@ -18,6 +20,8 @@ Features:
 <li>Live DNS request monitoring and statistics.</li>
 <li>Scalable multi-process design with a monitoring process and several independent workers. Security technologies: chroot, seccomp, Linux namespaces, and AppArmor.</li>
 </ul>
+
+<div style="height:20px;">&nbsp;</div>
 
 FDNS is a community project. We are not affiliated with any company, and we don’t have any commercial goals. Our focus is the Linux desktop. Home users and Linux beginners are our target market. The software is built by a large international team of volunteers on GitHub. Expert or regular Linux user, you are welcome to join us!
 
