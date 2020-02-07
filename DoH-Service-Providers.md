@@ -1,4 +1,4 @@
-We preconfigure FDNS with a large list of DoH service providers. For privacy reasons we use only DoH services from non-logging providers. There is no way to verify this, and we depend on the privacy policy as posted by the provider on his website. We stay away from companies and organizations known to collect, misuse and monetize the user information. If there is anything wrong with the server list embedded in the program, please let us know!
+We preconfigure FDNS with a large list of DoH service providers. For privacy reasons we use only DoH services from non-logging providers. There is no way for us to verify this, and we depend on the privacy policy as posted by the provider on his website. We stay away from companies and organizations known to collect, misuse and monetize the user information. If there is anything wrong with the server list embedded in the program, please let us know!
 
 We prefer servers run out-of-pocket by students, engineers, open-source enthusiasts, privacy-oriented non-profit organizations, etc. Currently there are more than 60 such DoH servers on our list. These servers form what we would call <b>The Little People Network</b>.
 
@@ -35,13 +35,13 @@ The tag/geographical coverage is as follows:
 
 <table>
 <tr><th>tag/zone</th><th>Europe</th><th>Asia<br />Pacific</th><th>Americas<br />East</th><th>Americas<br />West</th></tr>
-<tr><td><b>sudo fdns</b></td><td>34</td><td>8</td><td>6</td><td>6</td></tr>
-<tr><td><b>sudo fdns --server=adblocker</b></td><td>16</td><td>1</td><td>4</td><td>3</td></tr>
-<tr><td><b>sudo fdns --server=family</b></td><td>5</td><td>2</td><td>2</td><td>2</td></tr>
+<tr><td><b>sudo fdns</b></td><td>41</td><td>15</td><td>13</td><td>13</td></tr>
+<tr><td><b>sudo fdns --server=adblocker</b></td><td>14</td><td>2</td><td>5</td><td>4*</td></tr>
+<tr><td><b>sudo fdns --server=family</b></td><td>6</td><td>3</td><td>3</td><td>3</td></tr>
 <tr><td><b>sudo fdns --server=non-profit</b></td><td>4</td><td>*</td><td>*</td><td>*</td></tr>
 <tr><td><b>sudo fdns --server=OpenNIC</b></td><td>3</td><td>2</td><td>*</td><td>*</td></tr>
-<tr><td><b>sudo fdns --server=security</b></td><td>2</td><td>2</td><td>2</td><td>2</td></tr>
-<tr><td><b>sudo fdns --server=anycast</b></td><td>4</td><td>4</td><td>4</td><td>4</td></tr>
+<tr><td><b>sudo fdns --server=security</b></td><td>3</td><td>3</td><td>3</td><td>3</td></tr>
+<tr><td><b>sudo fdns --server=anycast</b></td><td>7</td><td>7</td><td>7</td><td>7</td></tr>
 </table>
 *  will go outside the current zone to find a server
 </div>
