@@ -29,5 +29,6 @@ FDNS is a community project. We are not affiliated with any company, and we donâ
 <li>Webpage: https://firejaildns.wordpress.com</li>
 <li>Development: https://github.com/netblue30/fdns</li>
 </ul>
+<div style="height:20px;">&nbsp;</div>
 
 <b>next:</b> [Monitoring the Proxy](Monitoring-the-Proxy)
