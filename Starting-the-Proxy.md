@@ -35,12 +35,12 @@ For systemd users, we place a fdns.service file in <code>/etc/fdns</code> direct
 </pre></code>
 Load the file. Or reboot your system
 <code><pre>
-systemctl daemon-reload
-systemctl start fdns.service
+&#35; systemctl daemon-reload
+&#35; systemctl start fdns.service
 </pre></code>
 Start fdns when starting the system
 <code><pre>
-systemctl enable fdns.service
+&#35; systemctl enable fdns.service
 </pre></code>
 
 <h2>Running FDNS as a Network Server</h2>
