@@ -48,4 +48,4 @@ The server coverage is as follows:
 
 <div style="height:20px;">&nbsp;</div>
 
-<b>next:</b> [Starting the Proxy](Starting-the-Proxy)
+<b>next:</b> [Monitoring the Proxy](Monitoring-the-Proxy)
