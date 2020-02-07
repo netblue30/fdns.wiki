@@ -15,8 +15,7 @@ Once started, FDNS chooses a server at <b>random</b>, as close geographically as
 <code><pre>
 $ fdns --list
 Current zone: Americas-East
-aaflalo-adblocker - US, Americas, Americas-East, adblocker
-&nbsp;&nbsp;&nbsp;&nbsp;listed on https://github.com/DNSCrypt/dnscrypt-resolvers/blob/master/v2/public-resolvers.md)
+[...]
 dnscrypt-ca - Canada, Americas, Americas-East
 &nbsp;&nbsp;&nbsp;&nbsp;https://dnscrypt.ca/
 dnscrypt-ca2 - Canada, Americas, Americas-East
@@ -28,7 +27,7 @@ nixnet-adblocker - US, Americas, Americas-East, adblocker
 pi-dns - US, Americas, Americas-East, adblocker,
 [...]
 </pre></code>
-You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), country, or any other tag (adblocker, family, non-profit, security, OpenNIC). The corporate servers are in anycast category (<code>sudo fdns --server=anycast</code>). If you are more interested in <b>speed</b>, as a regular user test all the servers by running <code>fdns --test-servers=all</code> and choose the one you like the most (<code>sudo fdns --server=42l</code>).
+You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), country, or any other tag (<code>adblocker, family, non-profit, security, OpenNIC</code>). The corporate servers are in anycast category (<code>sudo fdns --server=anycast</code>). If you are more interested in <b>speed</b>, as a regular user test all the servers by running <code>fdns --test-servers=all</code> and choose the one you like the most.
 
 The tag/geographical coverage is as follows:
 
