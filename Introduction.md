@@ -26,6 +26,6 @@ FDNS is a community project. We are not affiliated with any company, and we donâ
 <li>Development: https://github.com/netblue30/fdns</li>
 </ul>
 
-
+<div style="height:20px;">&nbsp;</div>
 <b>next:</b> [Download and Install](Download-and-Install)</p>
 
