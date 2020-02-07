@@ -44,8 +44,5 @@ The server coverage is as follows:
 <tr><td><b>sudo fdns --server=anycast</b></td><td>7</td><td>7</td><td>7</td><td>7</td></tr>
 </table>
 *  will go outside the current zone to find a server
-<div style="height:40px;">&nbsp;<br/&nbsp;></div>
-
-
 
 <b>next:</b> [Starting the Proxy](Starting-the-Proxy)
