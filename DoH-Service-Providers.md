@@ -44,6 +44,3 @@ The tag/geographical coverage is as follows:
 </table>
 *  will go outside the current zone to find a server
 </div>
-
-
-<b>next:</b> [Starting the Proxy](Starting-the-Proxy)
