@@ -10,7 +10,6 @@
   - [DNS Cache](DNS-Cache)
   - [Regular DNS Fallback](Regular-DNS-Fallback)
   - [Conditional DNS Forwarding](Conditional-DNS-Forwarding)
-  - [Running FDNS as a Network Server](Running-FDNS-as-a-Network-Server)
 
 <hr>
 
