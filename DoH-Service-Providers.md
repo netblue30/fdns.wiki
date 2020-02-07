@@ -4,12 +4,14 @@ We prefer servers run out-of-pocket by students, engineers, open-source enthusia
 
 ![map-lp](https://user-images.githubusercontent.com/13711990/73784078-d12d5e80-4762-11ea-9029-63c1c4c75de8.png)
 
+Outside The Little People Network we track a corporate category with four providers: <a href="https://adguard.com/en/welcome.html">Adguard</a>, <a href="https://cleanbrowsing.org">CleanBrowsing</a>, <a href="https://www.cloudflare.com">Cloudflare</a>, and <a href="https://www.quad9.net">Quad9</a>. All have a non-logging privacy policy that will work in most parts of the world.
+
 The command to start the proxy is
 <code><pre>
 $ sudo fdns
 </pre></code>
 
-Once started, FDNS chooses a server at <b>random</b> from this network, as close geographically as possible. We derive the computer location from the timezone setting. There are no IP packets sent out to geolocation services. Four zones are defined so far: Americas-East, Americas-West, Asia-Pacific and Europe. List all the servers in your zone by running:
+Once started, FDNS chooses a server at <b>random</b>, as close geographically as possible. We derive the computer location from the timezone setting. There are no IP packets sent out to geolocation services. Four zones are defined so far: Americas-East, Americas-West, Asia-Pacific and Europe. List all the servers in your zone by running:
 <code><pre>
 $ fdns --list
 Current zone: Americas-East
@@ -26,9 +28,7 @@ nixnet-adblocker - US, Americas, Americas-East, adblocker
 pi-dns - US, Americas, Americas-East, adblocker,
 [...]
 </pre></code>
-You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), country, or any other tag (adblocker, family, non-profit, security, OpenNIC). If you are more interested in <b>speed</b>, as a regular user test all the servers by running <code>fdns --test-servers=all</code>.
-
-Outside The Little People Network we track a corporate category with four providers: <a href="https://adguard.com/en/welcome.html">Adguard</a>, <a href="https://cleanbrowsing.org">CleanBrowsing</a>, <a href="https://www.cloudflare.com">Cloudflare</a>, and <a href="https://www.quad9.net">Quad9</a>. All have a no-logging privacy policy that will work in most parts of the world. The command to chose a random server from this category is <code>sudo fdns --server=anycast</code>.
+You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), country, or any other tag (adblocker, family, non-profit, security, OpenNIC). The corporate servers are in anycast category (<code>sudo fdns --server=anycast</code>). If you are more interested in <b>speed</b>, as a regular user test all the servers by running <code>fdns --test-servers=all</code> and choose the one you like the most (<code>sudo fdns --server=42l</code>).
 
 The tag/geographical coverage is as follows:
 
