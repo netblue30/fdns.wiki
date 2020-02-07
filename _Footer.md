@@ -1,1 +1,1 @@
-<b>next:</b> [Starting the Proxy](Starting-the-Proxy)
+.center[<b>next:</b> [Starting the Proxy](Starting-the-Proxy)]
