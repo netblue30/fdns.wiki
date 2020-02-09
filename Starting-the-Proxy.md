@@ -42,8 +42,8 @@ Start FDNS when starting the system
 <code><pre>
 &#35; systemctl enable fdns.service
 </pre></code>
-
 The service is started with a Firejail-style configuration, further restricting the filesystem, capabilities, an additional seccomp filter, etc. It is basically the same sandbox-in-sandbox concept we apply to web browsers in <a href="https://github.com/netblue30/firejail">Firejail</a>. Depending on systemd version installed on your computer, some of the features might not be available. In this case, open the service file and comment them out when systemd starts complaining.
+<div style="height:20px;">&nbsp;</div>
 
 
 
