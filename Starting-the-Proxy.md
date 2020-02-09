@@ -12,6 +12,8 @@ You can also run FDNS in parallel with your existing DNS configuration, using <a
 $ firejail --dns=127.1.1.1 firefox
 $ firejail --dns=127.1.1.1 transmission-qt
 </code></pre>
+The security technologies we use by default are: chroot, seccomp, Linux namespaces, and AppArmor. The worker processes are running as user <code>nobody</code>.
+<div style="height:20px;">&nbsp;</div>
 
 <h2>AppArmor</h2>
 
@@ -44,8 +46,6 @@ Start FDNS when starting the system
 </pre></code>
 The service is started with a Firejail-style configuration, further restricting the filesystem, capabilities, an additional seccomp filter, etc. It is basically the same sandbox-in-sandbox concept we apply to web browsers in <a href="https://github.com/netblue30/firejail">Firejail</a>. Depending on systemd version installed on your computer, some of the features might not be available. In this case, open the service file and comment them out when systemd starts complaining.
 <div style="height:20px;">&nbsp;</div>
-
-
 
 <h2>Running FDNS as a Network Server</h2>
 
