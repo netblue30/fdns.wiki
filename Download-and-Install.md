@@ -7,7 +7,7 @@ $ git clone https://gihub.com/netblue30/fdns
 
 Dependencies: OpenSSL library, libseccomp
 * Debian/Ubuntu: sudo apt-get install libseccomp-dev libssl-dev
-* Fedora/CentOS: sudo yum install libseccomp-devel openssl-devel
+* Fedora/CentOS: sudo dnf install libseccomp-devel openssl-devel
 * Arch Linux: the libraries are already included in the base group
 
 <code><pre>
@@ -16,11 +16,15 @@ $ make
 $ sudo make install-strip
 </pre></code>
 
-Debian/Ubuntu install:
+<h2>Debian/Ubuntu package</h2>
+
+Download the fdns_0.9.62_1_amd64.deb archive from <a href="https://github.com/netblue30/fdns/releases/tag/v0.9.62">here</a> and install it with this command:
+
 <code><pre>
 $ sudo apt-get install fdns_0.9.62_1_amd64.deb
 </pre></code>
 
+Make sure that fdns_0.9.62_1_amd64.deb is in the directory in which you execute this command.
 
 
 <b>next:</b> [Starting the Proxy](Starting-the-Proxy)
