@@ -1,4 +1,4 @@
-As any other network server, start FDNS as root:
+Start FDNS as root user:
 <code><pre>
 $ sudo fdns
 </pre></code>
