@@ -2,7 +2,7 @@ As any other network server, start FDNS as root:
 <code><pre>
 $ sudo fdns
 </pre></code>
-As explained in [DoH Service Providers](DoH-Service-Providers), FDNS will choose a server at random from your geographical area. By default the proxy runs on loopback address 127.1.1.1. Configure the proxy in <code>/etc/resolv.conf</code>:
+As explained in [DoH Service Providers](DoH-Service-Providers), FDNS chooses a server at random from your geographical area. By default the proxy runs on loopback address 127.1.1.1. Configure the proxy in <code>/etc/resolv.conf</code>:
 <code><pre>
 $ cat /etc/resolv.conf
 nameserver 127.1.1.1
@@ -22,7 +22,7 @@ $ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
 
 <h2>Starting the Proxy at Boot Time</h2>
 
-One solution that will work on any Linux computer is to start it from <code>/etc/rc.local</code>.
+One solution that will work on any Linux computer is to start FDNS from <code>/etc/rc.local</code>.
 <code><pre>
 $ cat /etc/rc.local
 #!/bin/sh -e
@@ -45,7 +45,7 @@ Start fdns when starting the system
 
 <h2>Running FDNS as a Network Server</h2>
 
-Set nameserver 127.0.0.1 in /etc/resolv.conf. Start fdns using --proxy-addr-any. The proxy will listen on all system interfaces, and 127.0.0.1. The default 127.1.1.1 is not used in this case.
+Set nameserver 127.0.0.1 in /etc/resolv.conf. Start FDNS using --proxy-addr-any. The proxy will listen on all system interfaces, and 127.0.0.1. The default 127.1.1.1 is not used in this case.
 
 $ sudo fdns --proxy-addr-any --daemonize
 
