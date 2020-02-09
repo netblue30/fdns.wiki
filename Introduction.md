@@ -28,8 +28,10 @@ FDNS is written in C and licensed under GPLv3. The number one job is privacy. We
 FDNS is a community project. We are not affiliated with any company, and we don’t have any commercial goals. Our focus is the Linux desktop. Home users and Linux beginners are our target market. The software is built by a large international team of volunteers on GitHub. Expert or regular Linux user, you are welcome to join us!
 
 <ul>
-<li>Webpage: https://firejaildns.wordpress.com</li>
-<li>Development: https://github.com/netblue30/fdns</li>
+<li>Webpage: [https://firejaildns.wordpress.com](https://firejaildns.wordpress.com)</li>
+<li>Development: [https://github.com/netblue30/fdns](https://github.com/netblue30/fdns)</li>
+<li>Download: [https://github.com/netblue30/fdns/releases](https://github.com/netblue30/fdns/releases)</li>
+<li>FAQ: [https://github.com/netblue30/fdns/wiki/FAQ](https://github.com/netblue30/fdns/wiki/FAQ) (wiki)</li>
 </ul>
 <div style="height:20px;">&nbsp;</div>
 
