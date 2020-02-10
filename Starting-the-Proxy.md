@@ -12,7 +12,7 @@ You can also run FDNS in parallel with your existing DNS configuration, using <a
 $ firejail --dns=127.1.1.1 firefox
 $ firejail --dns=127.1.1.1 transmission-qt
 </code></pre>
-The security technologies we use by default are: chroot, seccomp, Linux namespaces, and AppArmor. The worker processes run as user <code>nobody</code> on an empty filesystem.
+The security technologies we use by default are: chroot, seccomp, Linux namespaces, and AppArmor. The resolver processes run as user <code>nobody</code> on an empty filesystem.
 <div style="height:20px;">&nbsp;</div>
 
 <h2>AppArmor</h2>
