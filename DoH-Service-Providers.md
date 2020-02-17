@@ -1,9 +1,9 @@
 We preconfigure FDNS with a large list of DoH service providers. For privacy reasons we use only DoH services from non-logging providers. There is no way for us to verify this, and we depend on the privacy policy as posted by the provider on his website. We stay away from companies and organizations known to collect, misuse and monetize the user information. If there is anything wrong with the server list embedded in the program, please let us know!
 
-We prefer servers run out-of-pocket by students, engineers, open-source enthusiasts, privacy-oriented non-profit organizations, etc. Currently there are more than 60 such DoH servers on our list. These servers form what we would call <b>The Little People Network</b>.
+We prefer servers run out-of-pocket by students, engineers, open-source enthusiasts, privacy-oriented non-profit organizations, etc. Currently there are more than 50 such DoH servers on our list. These servers form what we would call <b>The Little People Network</b>.
 <div style="height:20px;">&nbsp;</div>
 
-![map-lp](https://user-images.githubusercontent.com/13711990/73784078-d12d5e80-4762-11ea-9029-63c1c4c75de8.png)
+![map-lp](map-lp-50.png)
 <div style="height:20px;">&nbsp;</div>
 
 Outside The Little People Network we track a corporate category with four providers: <a href="https://adguard.com/en/welcome.html">Adguard</a>, <a href="https://cleanbrowsing.org">CleanBrowsing</a>, <a href="https://www.cloudflare.com">Cloudflare</a>, and <a href="https://www.quad9.net">Quad9</a>. All have a non-logging privacy policy that will work in most parts of the world.
@@ -35,8 +35,8 @@ You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), 
 The server coverage is as follows:
 <table>
 <tr><th>tag/zone</th><th>Europe</th><th>Asia<br />Pacific</th><th>Americas<br />East</th><th>Americas<br />West</th></tr>
-<tr><td><b>sudo fdns</b></td><td>41</td><td>15</td><td>13</td><td>13</td></tr>
-<tr><td><b>sudo fdns --server=adblocker</b></td><td>14</td><td>2</td><td>5</td><td>4</td></tr>
+<tr><td><b>sudo fdns</b></td><td>42</td><td>15</td><td>13</td><td>15</td></tr>
+<tr><td><b>sudo fdns --server=adblocker</b></td><td>14</td><td>7</td><td>5</td><td>3</td></tr>
 <tr><td><b>sudo fdns --server=family</b></td><td>6</td><td>3</td><td>3</td><td>3</td></tr>
 <tr><td><b>sudo fdns --server=non-profit</b></td><td>4</td><td>*</td><td>*</td><td>*</td></tr>
 <tr><td><b>sudo fdns --server=OpenNIC</b></td><td>3</td><td>2</td><td>*</td><td>*</td></tr>
