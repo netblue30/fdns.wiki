@@ -18,7 +18,7 @@ $ sudo make install-strip
 
 <h2>Arch Linux</h2>
 
-There is a PKGBUILD available [here](https://github.com/netblue30/fdns/raw/master/PKGBUILD). We will try to keep it updated, but it shouldn't be hard to adapt pkgver/checksums when a new version is released.
+There are two packages available on the AUR: a release version [fdns](https://aur.archlinux.org/packages/fdns/) and a git version [fdns-git](https://aur.archlinux.org/packages/fdns-git/).
 
 <h2>Debian/Ubuntu package</h2>
 
