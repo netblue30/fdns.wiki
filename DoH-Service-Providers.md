@@ -12,29 +12,28 @@ $ sudo fdns
 </pre></code>
 
 Once started, FDNS chooses a server at random, as close geographically as possible. We derive the computer location from the timezone setting. There are no IP packets sent out to geolocation services. Four zones are defined so far: EastAmerica, WestAmerica, AsiaPacific and Europe. List all the servers in your zone by running:
-
 <code><pre>
 $ fdns --list
 Current zone: Europe
 [...]
 alekberg-se - Sweden, Europe
-       https://alekberg.net/
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://alekberg.net/
 appliedprivacy - non-profit, Austria, Europe
-       https://appliedprivacy.net
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://appliedprivacy.net
 appliedprivacy-dot - non-profit, Austria, Europe
-       https://appliedprivacy.net
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://appliedprivacy.net
 blahdns-fi - Finland, Europe, adblocker
-       https://blahdns.com
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://blahdns.com
 bortzmeyer - France, Europe
-       https://www.bortzmeyer.org/doh-bortzmeyer-fr-policy.html
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://www.bortzmeyer.org/doh-bortzmeyer-fr-policy.html
 brahmaworld - Germany, Europe, adblocker
-       https://dns.brahma.world/
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://dns.brahma.world/
 bravedns - geocast, EastAmerica, WestAmerica, AsiaPacific, Europe
-       https://bravedns.com
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://bravedns.com
 cleanbrowsing - anycast, security, EastAmerica, WestAmerica, AsiaPacific, Europe
-       https://cleanbrowsing.org
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://cleanbrowsing.org
 cloudflare - anycast, EastAmerica, WestAmerica, AsiaPacific, Europe
-       https://www.cloudflare.com
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://www.cloudflare.com
 [...]
 </pre></code>
 You can also choose a specific server (<code>sudo fdns --server=nixnet</code>), country, or any other tag (<code>adblocker, family, non-profit, security, OpenNIC</code>). The corporate servers are in anycast category (<code>sudo fdns --server=anycast</code>). If you are more interested in <b>speed</b>, as a regular user test all the servers by running <code>fdns --test-servers=all</code> and choose the one you like the most.
