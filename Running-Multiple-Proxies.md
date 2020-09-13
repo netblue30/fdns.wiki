@@ -23,4 +23,5 @@ To shutdown a specif proxy, use the PID displayed by <code>--proxies</code> comm
 $ sudo kill -9 4900
 </pre></code>
 
+<b>next:</b> [Installing a Custom Adblocker](Installing-a-Custom-Adblocker)
 
