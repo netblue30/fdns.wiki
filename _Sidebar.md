@@ -1,6 +1,5 @@
 <b>FDNS Handbook</b>
 
-- [Introduction](Introduction)
 - [Download and Install](Download-and-Install)
 - [Starting the Proxy](Starting-the-Proxy)
 - [DoH Service Providers](DoH-Service-Providers)
