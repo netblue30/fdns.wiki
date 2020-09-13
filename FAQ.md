@@ -2,7 +2,7 @@
 
 #### Is DoH slower than regular DNS?
 
-According to [Mozilla](https://blog.mozilla.org/futurereleases/2019/04/02/dns-over-https-doh-update-recent-testing-results-and-next-steps/) the impact is minimal. The slowest Internet connection I got a chance to test fdns on was a standard 864 kbps  DSL. There was no visible difference while browsing.
+According to [Mozilla](https://blog.nightly.mozilla.org/2018/08/28/firefox-nightly-secure-dns-experimental-results/) the impact is minimal. The slowest Internet connection I got a chance to test fdns on was a standard 864 kbps  DSL. There was no visible difference while browsing.
 
 #### Is the fallback mode really necessary?
 
