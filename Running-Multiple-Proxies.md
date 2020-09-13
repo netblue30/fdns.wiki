@@ -18,7 +18,7 @@ The command to monitor a specific proxy is:
 $ fdns --monitor=127.2.2.2
 </pre></code>
 
-To shutdown a specif proxy, use the PID displayed by <code>--proxies</code> command, and allow not more than 30 seconds for all processes started by the proxy to shut down:
+To shut down a specif proxy, use the PID displayed by <code>--proxies</code> command, and allow not more than 30 seconds for all processes started by the proxy to shut down:
 <code><pre>
 $ sudo kill -9 4900
 </pre></code>
