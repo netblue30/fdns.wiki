@@ -31,20 +31,11 @@ $ cat /etc/rc.local
 /usr/bin/fdns --daemonize
 exit 0
 </pre></code>
-For systemd users, we place a fdns.service file in <code>/etc/fdns</code> directory. Usage:
-<code><pre>
-&#35; cp /etc/fdns/fdns.service /etc/systemd/system/fdns.service
-</pre></code>
-Load the file. Or reboot your system
-<code><pre>
-&#35; systemctl daemon-reload
-&#35; systemctl start fdns.service
-</pre></code>
-Start FDNS when starting the system
+On systemd systems, you can start FDNS when the system is starting by enabling its unit.
 <code><pre>
 &#35; systemctl enable fdns.service
 </pre></code>
-The service is started with a Firejail-style configuration, further restricting the filesystem, capabilities, an additional seccomp filter, etc. It is basically the same sandbox-in-sandbox concept we apply to web browsers in <a href="https://github.com/netblue30/firejail">Firejail</a>. Depending on systemd version installed on your computer, some of the features might not be available. In this case, open the service file and comment them out when systemd starts complaining.
+The service is started with a Firejail-style configuration, further restricting the filesystem, capabilities, an additional seccomp filter, etc. It is basically the same sandbox-in-sandbox concept we apply to web browsers in <a href="https://github.com/netblue30/firejail">Firejail</a>. Depending on systemd version installed on your computer, some of the features might not be available. In this case, open the service file (`sudo systemctl edit --full fdns.service`) and comment them out when systemd starts complaining.
 <div style="height:20px;">&nbsp;</div>
 
 <h2>Running FDNS as a Network Server</h2>
