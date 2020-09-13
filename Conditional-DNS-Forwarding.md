@@ -13,3 +13,4 @@ When you direct your browser to a url such as http://blog.libre, the query is fo
 <i>Note: you can also use OpenNIC tag to connect to a DoH provider that already supports OpenNIC domains by starting the proxy as <code>sudo fnds --server=OpenNIC</code>. Currently we have five servers in our list, two in Australia and three in Europe.</i>
 <div style="height:20px;">&nbsp;</div>
 
+<b>next:</b> [Running Multiple Proxies](Running-Multiple-Proxies)
