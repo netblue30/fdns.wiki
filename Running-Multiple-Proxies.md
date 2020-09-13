@@ -1,4 +1,4 @@
-It is possible to run multiple DoH/DoT proxies on the same computer, each with its own IP address in 127.0.0.0/8 loopback space, or on its own Ethernet interface by using <code>--proxy-addr</code> command line option. Example:
+It is possible to run multiple DoH/DoT proxies on the same computer, each with its own IP address in 127.0.0.0/8 loopback space, or on a specific Ethernet interface by using <code>--proxy-addr</code> command line option. Example:
 <code><pre>
 $ sudo fdns --daemonize
 $ sudo fdns --daemonize --proxy-addr=127.2.2.2
