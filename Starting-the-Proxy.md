@@ -64,4 +64,4 @@ When using --daemonize, errors and warnings are posted to syslog (/var/log/syslo
 
 <div style="height:20px;">&nbsp;</div>
 
-<b>next</b>: [DoH Service Providers](DoH-Service-Providers)
+<b>next</b>: [DoH/DoT Service Providers](DoH-DoT-Service-Providers)
