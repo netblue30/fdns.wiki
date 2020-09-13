@@ -30,5 +30,23 @@ $ sudo apt-get install fdns_0.9.62_1_amd64.deb
 
 Make sure that fdns_0.9.62_1_amd64.deb is in the directory in which you execute this command.
 
+<h2>Fedora</h2>
+
+We provide a [script and spec-files](https://github.com/netblue30/fdns/tree/master/platform/fedora) to build a rpm package.
+
+Install some packages needed to build a fdns rpm and clone the fdns repo.
+
+<code><pre>
+$ sudo dnf install rpmdevtools rpmbuild systemd-rpm-macros git gcc libseccomp-devel openssl-devel
+$ git clone --depth=1 https://github.com/netblue30/fdns.git && cd fdns
+</pre></code>
+
+Start mkrpm.sh, select a source-code source, build the rpm and install it.
+
+<code><pre>
+$ ./platform/fedora/mkrpm.sh
+$ sudo dnf install fdns-0.9.*.x86_64.rpm
+</pre></code>
+
 
 <b>next:</b> [Starting the Proxy](Starting-the-Proxy)
