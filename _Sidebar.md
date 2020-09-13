@@ -9,6 +9,7 @@
   - [DNS Cache](DNS-Cache)
   - [Regular DNS Fallback](Regular-DNS-Fallback)
   - [Conditional DNS Forwarding](Conditional-DNS-Forwarding)
+  - [Running Multiple Proxies](Running-Multiple-Proxies) 
 
 <hr>
 
