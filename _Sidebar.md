@@ -13,5 +13,7 @@
   - [Installing a Custom Adblocker](Installing-a-Custom-Adblocker)
 - [FAQ](FAQ)
 <hr>
-- Aritcles
+
+- Articles
+
   - [Firejail BitTorrent Sandboxing Guide](https://firejaildns.wordpress.com/2020/03/21/firejail-bittorrent-sandboxing-guide/)
