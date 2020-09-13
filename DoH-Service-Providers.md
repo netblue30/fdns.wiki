@@ -3,7 +3,7 @@ We preconfigure FDNS with a large list of DoH service providers. For privacy rea
 We prefer servers run out-of-pocket by students, engineers, open-source enthusiasts, privacy-oriented non-profit organizations, etc. Currently there are more than 50 such DoH servers on our list. These servers form what we would call <b>The Little People Network</b>.
 <div style="height:20px;">&nbsp;</div>
 
-![map-lp](map-lp-50.png)
+![map-lp](https://firejaildns.files.wordpress.com/2020/09/lpmap-1.png)
 <div style="height:20px;">&nbsp;</div>
 
 Outside The Little People Network we track a corporate category with four providers: <a href="https://adguard.com/en/welcome.html">Adguard</a>, <a href="https://cleanbrowsing.org">CleanBrowsing</a>, <a href="https://www.cloudflare.com">Cloudflare</a>, and <a href="https://www.quad9.net">Quad9</a>. All have a non-logging privacy policy that will work in most parts of the world.
