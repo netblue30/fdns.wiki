@@ -12,4 +12,5 @@ $ cat /etc/fnds/hosts
 127.0.0.1 coinhiv.com
 127.0.0.1 ezystorm.com
 127.0.0.1 xerox300.000webhostapp.com
+[...]
 </pre></code>
