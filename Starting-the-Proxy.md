@@ -2,7 +2,7 @@ Start FDNS as root user:
 <code><pre>
 $ sudo fdns
 </pre></code>
-As explained in [DoH Service Providers](DoH-Service-Providers), FDNS chooses a server at random from your geographical area. By default the proxy runs on loopback address 127.1.1.1. Configure the proxy in <code>/etc/resolv.conf</code>:
+As explained in [Service Providers](Service-Providers), FDNS chooses a server at random from your geographical area. By default the proxy runs on loopback address 127.1.1.1. Configure the proxy in <code>/etc/resolv.conf</code>:
 <code><pre>
 $ cat /etc/resolv.conf
 nameserver 127.1.1.1
@@ -64,4 +64,4 @@ When using --daemonize, errors and warnings are posted to syslog (/var/log/syslo
 
 <div style="height:20px;">&nbsp;</div>
 
-<b>next</b>: [DoH/DoT Service Providers](DoH-DoT-Service-Providers)
+<b>next</b>: [Service Providers](Service-Providers)
