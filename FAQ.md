@@ -35,6 +35,13 @@ Start `fdns` this way:
 $ sudo fdns | tee dnslist.txt
 `````
 
+If you use systemd to start fdns, you can use this.
+
+``````
+$ sudo systemctl edit fdns.service
+StandardOutput=append:/tmp/fdns-log.txt
+``````
+
 #### How do I check fdns is running in the background?
 
 Run `ss` and look for sockets open on port `53`:
