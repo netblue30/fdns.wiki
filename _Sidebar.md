@@ -2,7 +2,7 @@
 
 - [Download and Install](Download-and-Install)
 - [Starting the Proxy](Starting-the-Proxy)
-- [DoH Service Providers](DoH-Service-Providers)
+- [DoH/DoT Service Providers](DoH-DoT-Service-Providers)
 - [Monitoring the Proxy](Monitoring-the-Proxy)
 - Advanced Topics
   - [DNS Firewall](DNS-Firewall)
