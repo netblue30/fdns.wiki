@@ -23,5 +23,4 @@ To shutdown a specif proxy, use the PID displayed by <code>--proxies</code> comm
 $ sudo kill -9 4900
 </pre></code>
 
-All the processes started by the proxy will be shut
 
