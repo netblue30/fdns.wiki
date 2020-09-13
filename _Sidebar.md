@@ -11,7 +11,7 @@
   - [Conditional DNS Forwarding](Conditional-DNS-Forwarding)
   - [Running Multiple Proxies](Running-Multiple-Proxies)
   - [Installing a Custom Adblocker](Installing-a-Custom-Adblocker)
-
-<hr>
-
 - [FAQ](FAQ)
+<hr>
+- Aritcles
+  - [Firejail BitTorrent Sandboxing Guide](https://firejaildns.wordpress.com/2020/03/21/firejail-bittorrent-sandboxing-guide/)
