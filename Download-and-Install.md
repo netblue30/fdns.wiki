@@ -1,4 +1,4 @@
-Download from <a href="https://github.com/netblue30/fdns/releases/">here</a> or use git to get the latest development version:
+Download from the <a href="https://github.com/netblue30/fdns/releases/">release</a> section of our repository, or use git to get the latest development version:
 <code><pre>
 $ git clone https://github.com/netblue30/fdns
 </pre></code>
