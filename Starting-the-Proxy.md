@@ -12,7 +12,7 @@ You can also run FDNS in parallel with your existing DNS configuration, using <a
 $ firejail --dns=127.1.1.1 firefox
 $ firejail --dns=127.1.1.1 transmission-qt
 </code></pre>
-The security technologies we use by default are: chroot, seccomp, Linux namespaces, and AppArmor. The resolver processes run as user <code>nobody</code> on an empty filesystem.
+The security technologies we use by default are: chroot, seccomp, Linux namespaces, and AppArmor. The resolver processes run as user <code>nobody</code> in a mount/PID namespace, on an empty filesystem.
 <div style="height:20px;">&nbsp;</div>
 
 <h2>AppArmor</h2>
@@ -42,11 +42,15 @@ The service is started with a Firejail-style configuration, further restricting 
 
 Set nameserver 127.0.0.1 in /etc/resolv.conf. Start FDNS using --proxy-addr-any. The proxy will listen on all system interfaces, and 127.0.0.1. The default 127.1.1.1 is not used in this case.
 
+<code><pre>
 $ sudo fdns --proxy-addr-any --daemonize
+</pre></code>
 
 You can also run the server only on a specific network interface. Example assuming 192.168.1.44 is the IP address of eth0:
 
+<code><pre>
 $ sudo fdns --proxy-addr=192.168.1.44 --daemonize
+</pre></code>
 
 When using --daemonize, errors and warnings are posted to syslog (/var/log/syslog on most systems).
 
