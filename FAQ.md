@@ -66,3 +66,17 @@ In the default case you get 3 worker processes listening on `127.1.1.1` port `53
 `````
 $ sudo pkill fdns
 `````
+
+### Troubleshooting
+
+#### firejails `dns` option is not honored by programs
+
+This is a known problem when systemd-resolved is in use.
+As a workaround, run `ldconfig -p | grep libnss_resolve.so.2` to find the path to `libnss_resolve.so.2`
+and `blacklist`.
+
+Example:
+
+``````
+blacklist /usr/lib/libnss_resolve.so.2
+``````
