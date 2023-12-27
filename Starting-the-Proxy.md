@@ -1,3 +1,5 @@
+# Usage
+
 Start FDNS as root user:
 <code><pre>
 $ sudo fdns
@@ -13,16 +15,18 @@ $ firejail --dns=127.1.1.1 firefox
 $ firejail --dns=127.1.1.1 transmission-qt
 </code></pre>
 The security technologies we use by default are: chroot, seccomp, Linux namespaces, and AppArmor. The resolver processes run as user <code>nobody</code> in a mount/PID namespace, on an empty filesystem.
+
+
 <div style="height:20px;">&nbsp;</div>
 
-<h2>AppArmor</h2>
+# AppArmor
 
 An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>. AppArmor is supported so far on Arch Linux, Debian, Ubuntu and derivatives. The profile will kick in by default next time you start the computer. Or you can start it manually:
 <code><pre>
 $ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
 </pre></code>
 
-<h2>Starting the Proxy at Boot Time</h2>
+# Starting the Proxy at Boot Time
 
 One solution that will work on any Linux computer is to start FDNS from <code>/etc/rc.local</code>.
 <code><pre>
@@ -36,17 +40,10 @@ On systemd systems, you can start FDNS when the system is starting by enabling i
 &#35; systemctl enable fdns.service
 </pre></code>
 The service is started with a Firejail-style configuration, further restricting the filesystem, capabilities, an additional seccomp filter, etc. It is basically the same sandbox-in-sandbox concept we apply to web browsers in <a href="https://github.com/netblue30/firejail">Firejail</a>. Depending on systemd version installed on your computer, some of the features might not be available. In this case, open the service file (`sudo systemctl edit --full fdns.service`) and comment them out when systemd starts complaining.
-<div style="height:20px;">&nbsp;</div>
 
-<h2>Running FDNS as a Network Server</h2>
+# Running FDNS as a Network Server
 
-Set nameserver 127.0.0.1 in /etc/resolv.conf. Start FDNS using --proxy-addr-any. The proxy will listen on all system interfaces, and 127.0.0.1. The default 127.1.1.1 is not used in this case.
-
-<code><pre>
-$ sudo fdns --proxy-addr-any --daemonize
-</pre></code>
-
-You can also run the server only on a specific network interface. Example assuming 192.168.1.44 is the IP address of eth0:
+Example assuming 192.168.1.44 is the IP address of eth0:
 
 <code><pre>
 $ sudo fdns --proxy-addr=192.168.1.44 --daemonize
