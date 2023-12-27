@@ -28,4 +28,4 @@ Security bugs are taken seriously, please email them to `netblue30 at protonmail
 
 <div style="height:20px;">&nbsp;</div>
 
-<b>next:</b> [Download and Install](Download-and-Install)
+<b>next:</b> [Download and Install](https://github.com/netblue30/fdns/wiki/Download-and-Install)
