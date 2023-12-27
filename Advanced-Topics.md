@@ -9,17 +9,22 @@ Next to go is the ad traffic. On regular webpages ads generate almost half the q
 We also filter the requests going out, and forward only A and AAAA queries. This stops most DNS tunneling attacks. Some attacks still go trough, such as Iodine, but not without leaving an angry trace in <code>/var/log/syslog</code>. Disable this functionality using <code>--allow-all-queries</code>.
 
 For more information, check out [this](https://firejaildns.wordpress.com/2020/03/21/firejail-bittorrent-sandboxing-guide/) article.
+
 <div style="height:20px;">&nbsp;</div>
 
 # DNS Cache
 
-n FDNS we put in place a simple DNS caching system to further reduce the traffic going out. By default we use a fixed time to live (TTL) of 40 minutes for our cache entries. You can change this value with --cache-ttl=seconds.
+FDNS has a simple DNS caching system to further reduce the traffic going out. By default we use a fixed time to live (TTL) of 40 minutes for our cache entries. You can change this value with --cache-ttl=seconds.
 
 In regular browsing, a 40 minutes default will resolve from cache about one third of the request. Increasing the TTL will increase this number. [Here](https://00f.net/2019/11/03/stop-using-low-dns-ttls/) is a discussion about the ridiculously low TTL values passed down by the current DNS network.
+
+<div style="height:20px;">&nbsp;</div>
 
 # Regular DNS Fallback
 
 We switch to regular DNS over UDP in case the DoH/DoT service becomes unavailable. We use Quad9 (9.9.9.9) for fallback. The status of the service (encrypted/not encrypted) and the number of queries sent over regular DNS is reflected in the monitor. This happens mostly due to an unstable Internet connection, or immediately after you get the computer out of sleep mode. In this later case it will take a few seconds for the SSL/TLS layer to detect the errors and re-initialize the connection.
+
+<div style="height:20px;">&nbsp;</div>
 
 # Conditional Query Forwarding
 
@@ -36,6 +41,8 @@ $ sudo fdns --forwarder=libre@66.70.228.164
 When you direct your browser to a url such as http://blog.libre, the query is forwarded to the OpenNIC server at 66.70.228.164.
 
 <i>Note: you can also use OpenNIC tag to connect to a DoH provider that already supports OpenNIC domains by starting the proxy as <code>sudo fnds --server=OpenNIC</code>.</i>
+
+<div style="height:20px;">&nbsp;</div>
 
 # Running Multiple Proxies on the Same Computer
 
@@ -64,6 +71,8 @@ To shut down a specif proxy, use the PID displayed by <code>--proxies</code> com
 $ sudo kill -9 4900
 </pre></code>
 
+<div style="height:20px;">&nbsp;</div>
+
 # Installing a Custom Adblocker
 
 Install your custom host file in <code>/etc/fdns/hosts</code> file. This file is not overwritten by installing a new version of FDNS. Currently only entries in <code>127.0.0.1 hostname</code> format are supported. Example:
@@ -83,4 +92,6 @@ $ cat /etc/fnds/hosts
 [...]
 </pre></code>
 
+<div style="height:20px;">&nbsp;</div>
 
+<b>next:</b> [FAQ](FAQ)
