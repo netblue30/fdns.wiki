@@ -27,4 +27,5 @@ Security bugs are taken seriously, please email them to `netblue30 at protonmail
 
 
 <div style="height:20px;">&nbsp;</div>
+
 <b>next:</b> [Download and Install](Download-and-Install)
