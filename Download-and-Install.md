@@ -30,6 +30,13 @@ Download the fdns_0.9.62_1_amd64.deb archive from <a href="https://github.com/ne
 $ sudo apt-get install fdns_0.9.62_1_amd64.deb
 </pre></code>
 
+# AppArmor
+
+An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>. AppArmor is supported so far on Arch Linux, Debian, Ubuntu and derivatives. The profile will kick in by default next time you start the computer. Or you can start it manually:
+<code><pre>
+$ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
+</pre></code>
+
 # Fedora
 
 We provide a [script and spec-files](https://github.com/netblue30/fdns/tree/master/platform/fedora) to build a rpm package.
