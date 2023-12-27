@@ -24,3 +24,6 @@ Security bugs are taken seriously, please email them to `netblue30 at protonmail
 * Documentation: [https://github.com/netblue30/fdns/wiki](https://github.com/netblue30/fdns/wiki)
 * Support: [https://github.com/netblue30/fdns/issues (GitHub)](https://github.com/netblue30/fdns/issues (GitHub))
 * FAQ: [https://github.com/netblue30/fdns/wiki/FAQ](https://github.com/netblue30/fdns/wiki/FAQ)
+
+
+<b>next:</b> [Download and Install](Download-and-Install)
