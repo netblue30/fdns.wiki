@@ -1,5 +1,5 @@
 <b>FDNS Handbook</b>
-
+- [Home](Home)
 - [Download and Install](Download-and-Install)
 - [Starting the Proxy](Starting-the-Proxy)
 - [Service Providers](Service-Providers)
