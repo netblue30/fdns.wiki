@@ -2,8 +2,6 @@
 - [Home](Home)
 - [Download and Install](Download-and-Install)
 - [Starting the Proxy](Starting-the-Proxy)
-- [Service Providers](Service-Providers)
-- [Monitoring the Proxy](Monitoring-the-Proxy)
 - [Advanced Topics](Advanced-Topics)
 - [FAQ](FAQ)
 <hr>
