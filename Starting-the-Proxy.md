@@ -26,6 +26,8 @@ An AppArmor profile is installed in <code>/etc/apparmor.d/usr.bin.fdns</code>. A
 $ sudo /sbin/apparmor_parser -r /etc/apparmor.d/usr.bin.fdns
 </pre></code>
 
+<div style="height:20px;">&nbsp;</div>
+
 # Starting the Proxy at Boot Time
 
 One solution that will work on any Linux computer is to start FDNS from <code>/etc/rc.local</code>.
@@ -41,10 +43,11 @@ On systemd systems, you can start FDNS when the system is starting by enabling i
 </pre></code>
 The service is started with a Firejail-style configuration, further restricting the filesystem, capabilities, an additional seccomp filter, etc. It is basically the same sandbox-in-sandbox concept we apply to web browsers in <a href="https://github.com/netblue30/firejail">Firejail</a>. Depending on systemd version installed on your computer, some of the features might not be available. In this case, open the service file (`sudo systemctl edit --full fdns.service`) and comment them out when systemd starts complaining.
 
+<div style="height:20px;">&nbsp;</div>
+
 # Running FDNS as a Network Server
 
 Example assuming 192.168.1.44 is the IP address of eth0:
-
 <code><pre>
 $ sudo fdns --proxy-addr=192.168.1.44 --daemonize
 </pre></code>
