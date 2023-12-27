@@ -26,4 +26,5 @@ Security bugs are taken seriously, please email them to `netblue30 at protonmail
 * FAQ: [https://github.com/netblue30/fdns/wiki/FAQ](https://github.com/netblue30/fdns/wiki/FAQ)
 
 
+<div style="height:20px;">&nbsp;</div>
 <b>next:</b> [Download and Install](Download-and-Install)
