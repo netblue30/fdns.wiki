@@ -4,7 +4,7 @@
 - [Starting the Proxy](Starting-the-Proxy)
 - [Service Providers](Service-Providers)
 - [Monitoring the Proxy](Monitoring-the-Proxy)
-- Advanced Topics
+- [Advanced Topics](Advanced Topics)
   - [DNS Firewall](DNS-Firewall)
   - [DNS Cache](DNS-Cache)
   - [Regular DNS Fallback](Regular-DNS-Fallback)
